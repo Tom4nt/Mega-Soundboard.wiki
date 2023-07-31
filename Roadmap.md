@@ -1,2 +1,33 @@
-This roadmap contains the planned features to be implemented before the release of Mega Soundboard 1.0.0.
-_Work in progress_
+### Features to implement before the release of 1.0.0.
+Ordered by priority from top to bottom. An issue will be created for each feature as needed.
+
+---
+
+- [ ] [Button to sort sounds alphabetically](https://github.com/Tom4nt/Mega-Soundboard/issues/51).
+- [ ] [Sound Looping](https://github.com/Tom4nt/Mega-Soundboard/issues/50).
+  - A Quick Setting for enabling/disabling looping sounds. Must support keybinds.
+- [ ] [Quick Sounds](https://github.com/Tom4nt/Mega-Soundboard/issues/54).
+- [ ] Button to request a feature.
+- [ ] "Go to folder" button. Shown in linked Soundboards.
+- [ ] Button to clear Soundboard.
+- [ ] Tray icon for light mode.
+  - The tray icon is almost invisible when the taskbar is in light mode. It should have a dark border or shadow around it.
+- [ ] [Sound groups](https://github.com/Tom4nt/Mega-Soundboard/issues/55).
+- [ ] [Api](https://github.com/Tom4nt/Mega-Soundboard/issues/52).
+- [ ] UI Redesign using some framework (maybe Svelte).
+- [ ] Separate settings in sections.
+- [ ] Direct keybinds.
+  - Keybinds set directly in the action button (right click) instead of going to the Settings.
+- [ ] Quick add.
+  - Select multiple sounds to quickly create a Soundboard, or a folder to create a linked Soundboard.
+- [ ] Trim sounds in the app.
+- [ ] Unlimited number of audio devices.
+  - A way to add remove devices. **Note**: README needs to be updated.
+- [ ] Key sequence recording.
+  - The ability to record sequences of individual keys and sequences of combinations of keys instead of just a single combination.
+- [ ] Package files.
+  - A way to import/export files that contain soundboards and sounds.
+- [ ] Action messages and undo.
+  - Messages that show after important actions are performed. They contain a button to undo the action.
+
+More might be added.
