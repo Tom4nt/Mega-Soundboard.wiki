@@ -28,6 +28,6 @@ Ordered by priority from top to bottom. An issue will be created for each featur
 - [ ] Package files.
   - A way to import/export files that contain soundboards and sounds.
 - [ ] Action messages and undo.
-  - Messages that show after important actions are performed. They contain a button to undo the action.
+  - Messages that show up after important actions are performed. They contain a button to undo the action.
 
 More might be added.
