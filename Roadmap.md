@@ -3,11 +3,11 @@ Ordered by priority from top to bottom. An issue will be created for each featur
 
 ---
 
-- [ ] [Button to sort sounds alphabetically](https://github.com/Tom4nt/Mega-Soundboard/issues/51).
+- [x] [Button to sort sounds alphabetically](https://github.com/Tom4nt/Mega-Soundboard/issues/51).
 - [ ] [Sound Looping](https://github.com/Tom4nt/Mega-Soundboard/issues/50).
   - A Quick Setting for enabling/disabling looping sounds. Must support keybinds.
 - [ ] [Quick Sounds](https://github.com/Tom4nt/Mega-Soundboard/issues/54).
-- [ ] Button to request a feature.
+- [ ] Change "Report a Bug" button to "Feedback" and link to the "New issue" page.
 - [ ] "Go to folder" button. Shown in linked Soundboards.
 - [ ] Button to clear Soundboard.
 - [ ] Tray icon for light mode.
