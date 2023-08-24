@@ -13,6 +13,7 @@ Ordered by priority from top to bottom. An issue will be created for each featur
 - [ ] Tray icon for light mode.
   - The tray icon is almost invisible when the taskbar is in light mode. It should have a dark border or shadow around it.
 - [ ] [Sound groups](https://github.com/Tom4nt/Mega-Soundboard/issues/55).
+- [ ] [Global Search](https://github.com/Tom4nt/Mega-Soundboard/issues/61).
 - [ ] [Api](https://github.com/Tom4nt/Mega-Soundboard/issues/52).
 - [ ] UI Redesign using some framework (maybe Svelte).
 - [ ] Separate settings in sections.
