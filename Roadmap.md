@@ -15,6 +15,7 @@ Ordered by priority from top to bottom. An issue will be created for each featur
 - [ ] [Global Search](https://github.com/Tom4nt/Mega-Soundboard/issues/61).
 - [ ] [Api](https://github.com/Tom4nt/Mega-Soundboard/issues/52).
 - [ ] UI Redesign using some framework (maybe Svelte).
+- [ ] [More intuitive "Move sound"](https://github.com/Tom4nt/Mega-Soundboard/issues/63).
 - [ ] Separate settings in sections.
 - [ ] Direct keybinds.
   - Keybinds set directly in the action button (right click) instead of going to the Settings.
