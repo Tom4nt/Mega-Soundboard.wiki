@@ -23,7 +23,7 @@ Ordered by priority from top to bottom. An issue will be created for each featur
   - Select multiple sounds to quickly create a Soundboard, or a folder to create a linked Soundboard.
 - [ ] Trim sounds in the app.
 - [ ] Unlimited number of audio devices.
-  - A way to add remove devices. **Note**: README needs to be updated.
+  - A way to add and remove devices. **Note**: README needs to be updated.
 - [ ] Key sequence recording.
   - The ability to record sequences of individual keys and sequences of combinations of keys instead of just a single combination.
 - [ ] Package files.
