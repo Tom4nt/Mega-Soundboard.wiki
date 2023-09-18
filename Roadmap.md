@@ -9,7 +9,7 @@ Ordered by priority from top to bottom. An issue will be created for each featur
 - [x] [Quick Sounds](https://github.com/Tom4nt/Mega-Soundboard/issues/54).
 - [x] Change "Report a Bug" button to "Feedback" and link to the "New issue" page.
 - [x] ["Go to folder" button](https://github.com/Tom4nt/Mega-Soundboard/issues/59). Shown in linked Soundboards.
-- [ ] Tray icon for light mode.
+- [x] Tray icon for light mode.
   - The tray icon is almost invisible when the taskbar is in light mode. It should have a dark border or shadow around it.
 - [ ] [Sound groups](https://github.com/Tom4nt/Mega-Soundboard/issues/55).
 - [ ] [Global Search](https://github.com/Tom4nt/Mega-Soundboard/issues/61).
