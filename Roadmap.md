@@ -14,7 +14,6 @@ Ordered by priority from top to bottom. An issue will be created for each featur
 - _v0.7.0_
 - [ ] [Sound groups](https://github.com/Tom4nt/Mega-Soundboard/issues/55).
 - [ ] [Global Search](https://github.com/Tom4nt/Mega-Soundboard/issues/61).
-- [ ] [Api](https://github.com/Tom4nt/Mega-Soundboard/issues/52).
 - _v0.8.0_
 - [ ] UI Redesign using some framework (maybe Svelte).
 - [ ] [More intuitive "Move sound"](https://github.com/Tom4nt/Mega-Soundboard/issues/63).
@@ -35,6 +34,7 @@ Ordered by priority from top to bottom. An issue will be created for each featur
   - A way to import/export files that contain soundboards and sounds.
 - [ ] Action messages and undo.
   - Messages that show up after important actions are performed. They contain a button to undo the action.
+- [ ] [Api](https://github.com/Tom4nt/Mega-Soundboard/issues/52).
 - _v1.0.0_
 
 More might be added.
