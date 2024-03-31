@@ -15,6 +15,7 @@ Ordered by priority from top to bottom. An issue will be created for each featur
 
 ### v0.8.0
 - [ ] [Sound groups](https://github.com/Tom4nt/Mega-Soundboard/issues/55).
+- [ ] [Global Search](https://github.com/Tom4nt/Mega-Soundboard/issues/61).
 
 ### v0.9.0
 - [ ] Improvement of the development experience by using Electron recommended tools instead of Browserify.
@@ -23,7 +24,6 @@ Ordered by priority from top to bottom. An issue will be created for each featur
 - [ ] UI Redesign.
 
 ### v0.10.0
-- [ ] [Global Search](https://github.com/Tom4nt/Mega-Soundboard/issues/61).
 - [ ] [More intuitive "Move sound"](https://github.com/Tom4nt/Mega-Soundboard/issues/63).
 - [ ] Unlimited number of audio devices.
   - A way to add and remove devices. **Note**: README needs to be updated.
