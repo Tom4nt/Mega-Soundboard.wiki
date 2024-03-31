@@ -1,8 +1,9 @@
-### Features to implement before the release of 1.0.0.
+### List of planned features
 Ordered by priority from top to bottom. An issue will be created for each feature as needed.
 
 ---
 
+### v0.7.0 (current)
 - [x] [Button to sort sounds alphabetically](https://github.com/Tom4nt/Mega-Soundboard/issues/51).
 - [x] [Sound Looping](https://github.com/Tom4nt/Mega-Soundboard/issues/50).
   - A Quick Setting for enabling/disabling looping sounds. Must support keybinds.
@@ -11,30 +12,34 @@ Ordered by priority from top to bottom. An issue will be created for each featur
 - [x] ["Go to folder" button](https://github.com/Tom4nt/Mega-Soundboard/issues/59). Shown in linked Soundboards.
 - [x] Tray icon for light mode.
   - The tray icon is almost invisible when the taskbar is in light mode. It should have a dark border or shadow around it.
-- _v0.7.0_
+
+### v0.8.0
 - [ ] [Sound groups](https://github.com/Tom4nt/Mega-Soundboard/issues/55).
+
+### v0.9.0
+- [ ] Improvement of the development experience by using Electron recommended tools instead of Browserify.
+- [ ] Use of Lit for ease of development and more readable code.
+- [ ] Rethink how data is stored/retrieved. Currently, everything is in a single JSON file and loaded to memory on launch 😨.
+- [ ] UI Redesign.
+
+### v0.10.0
 - [ ] [Global Search](https://github.com/Tom4nt/Mega-Soundboard/issues/61).
-- _v0.8.0_
-- [ ] UI Redesign using some framework (maybe Svelte).
 - [ ] [More intuitive "Move sound"](https://github.com/Tom4nt/Mega-Soundboard/issues/63).
-- [ ] Separate settings in sections.
-- _v0.9.0_
-- [ ] Direct keybinds.
-  - Keybinds set directly in the action button (right click) instead of going to the Settings.
-- [ ] Quick add.
-  - Select multiple sounds to quickly create a Soundboard, or a folder to create a linked Soundboard.
-- [ ] Trim sounds in the app.
-- _v0.10.0_
 - [ ] Unlimited number of audio devices.
   - A way to add and remove devices. **Note**: README needs to be updated.
-- [ ] Key sequence recording.
-  - The ability to record sequences of individual keys and sequences of combinations of keys instead of just a single combination.
-- _v0.11.0_
-- [ ] Package files.
-  - A way to import/export files that contain soundboards and sounds.
+- [ ] Trim sounds in the app.
+
+### v0.11.0 (QOL update)
+- [ ] Separate settings in sections.
+- [ ] Quick add.
+  - Select multiple sounds to quickly create a Soundboard, or a folder to create a linked Soundboard.
+- [ ] Direct keybinds.
+  - Keybinds set directly in the action button (right click) instead of going to the Settings.
 - [ ] Action messages and undo.
   - Messages that show up after important actions are performed. They contain a button to undo the action.
-- [ ] [Api](https://github.com/Tom4nt/Mega-Soundboard/issues/52).
-- _v1.0.0_
 
-More might be added.
+### v1.0.0 (release)
+- [ ] Package files.
+  - A way to import/export files that contain soundboards and sounds.
+- [ ] Key sequence recording.
+  - The ability to record sequences of individual keys and sequences of combinations of keys instead of just a single combination.
