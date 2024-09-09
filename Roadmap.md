@@ -14,16 +14,17 @@ Ordered by priority from top to bottom. An issue will be created for each featur
   - The tray icon is almost invisible when the taskbar is in light mode. It should have a dark border or shadow around it.
 
 ### v0.8.0
-- [ ] [Sound groups](https://github.com/Tom4nt/Mega-Soundboard/issues/55).
-- [ ] [Global Search](https://github.com/Tom4nt/Mega-Soundboard/issues/61).
+- [x] [Sound groups](https://github.com/Tom4nt/Mega-Soundboard/issues/55).
+- [ ] Proper Linux support.
 
 ### v0.9.0
-- [ ] Improvement of the development experience by using Electron recommended tools instead of Browserify.
+- [ ] Improvement of the development experience by using better tools and HMR.
 - [ ] Use of Lit for ease of development and more readable code.
-- [ ] Rethink how data is stored/retrieved. Currently, everything is in a single JSON file and loaded to memory on launch 😨.
 - [ ] UI Redesign.
+- [ ] [Global Search](https://github.com/Tom4nt/Mega-Soundboard/issues/61).
 
 ### v0.10.0
+- [ ] Rethink how data is stored/retrieved. Currently, everything is in a single JSON file and loaded to memory on launch 😨.
 - [ ] [More intuitive "Move sound"](https://github.com/Tom4nt/Mega-Soundboard/issues/63).
 - [ ] Unlimited number of audio devices.
   - A way to add and remove devices. **Note**: README needs to be updated.
