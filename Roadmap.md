@@ -3,7 +3,7 @@ Ordered by priority from top to bottom. An issue will be created for each featur
 
 ---
 
-### v0.7.0 (current)
+### v0.7.0
 - [x] [Button to sort sounds alphabetically](https://github.com/Tom4nt/Mega-Soundboard/issues/51).
 - [x] [Sound Looping](https://github.com/Tom4nt/Mega-Soundboard/issues/50).
   - A Quick Setting for enabling/disabling looping sounds. Must support keybinds.
@@ -13,9 +13,9 @@ Ordered by priority from top to bottom. An issue will be created for each featur
 - [x] Tray icon for light mode.
   - The tray icon is almost invisible when the taskbar is in light mode. It should have a dark border or shadow around it.
 
-### v0.8.0
+### v0.8.0 (current)
 - [x] [Sound groups](https://github.com/Tom4nt/Mega-Soundboard/issues/55).
-- [ ] Proper Linux support.
+- [x] Proper Linux support.
 
 ### v0.9.0
 - [ ] Improvement of the development experience by using better tools and HMR.
