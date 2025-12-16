@@ -1,5 +1,5 @@
 ### List of planned features
-Ordered by priority from top to bottom. An issue will be created for each feature as needed.
+An issue will be created for each feature as needed.
 
 ---
 
@@ -19,15 +19,15 @@ Ordered by priority from top to bottom. An issue will be created for each featur
 
 ### v0.9.0
 - [ ] Improvement of the development experience by using better tools and HMR.
-- [ ] Use of Lit for ease of development and more readable code.
+- [ ] Start using a frontend framework for ease of development and more readable code.
 - [ ] UI Redesign.
 - [ ] [Global Search](https://github.com/Tom4nt/Mega-Soundboard/issues/61).
+- [ ] [Key processing mode and loop mode for individual sounds](https://github.com/Tom4nt/Mega-Soundboard/issues/73).
 
 ### v0.10.0
 - [ ] Rethink how data is stored/retrieved. Currently, everything is in a single JSON file and loaded to memory on launch 😨.
 - [ ] [More intuitive "Move sound"](https://github.com/Tom4nt/Mega-Soundboard/issues/63).
-- [ ] Unlimited number of audio devices.
-  - A way to add and remove devices. **Note**: README needs to be updated.
+- [ ] [Trigger sounds on microphone activity/silence](https://github.com/Tom4nt/Mega-Soundboard/issues/73).
 - [ ] Trim sounds in the app.
 
 ### v0.11.0 (QOL update)
@@ -38,6 +38,8 @@ Ordered by priority from top to bottom. An issue will be created for each featur
   - Keybinds set directly in the action button (right click) instead of going to the Settings.
 - [ ] Action messages and undo.
   - Messages that show up after important actions are performed. They contain a button to undo the action.
+- [ ] Unlimited number of audio devices.
+  - A way to add and remove devices. **Note**: README needs to be updated.
 
 ### v1.0.0 (release)
 - [ ] Package files.
